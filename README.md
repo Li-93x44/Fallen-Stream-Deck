@@ -1,4 +1,5 @@
 # FALLEN Stream Deck 
+## NO PCB
 The first question people might have when they see the word "Stream Deck" is what is a Stream Deck? 
 Well to answer that question we'll have to first look at the people who use it,  ex: Livestreamers, Video editors, Photo editors, Graphic designers, Gamers, sometimes regular people, and colorists even (although the ones they use are solely for colouring and nothing else). From the people I've mentioned it might create another question what do they need it for? DOn't worry I'll answer that as well.
 
